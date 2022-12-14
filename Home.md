@@ -41,7 +41,7 @@ a[1] = 10
 
 Second iteration
 
-### a[2] = 20
+a[2] = 20
 
 ![image](https://user-images.githubusercontent.com/116723128/207602640-c0dc7e8d-bbe9-406d-a8d1-e24cd823775a.png)
 
