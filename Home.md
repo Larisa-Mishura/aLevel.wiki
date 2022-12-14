@@ -95,7 +95,7 @@ Now, the array is completely sorted.
 
 ![image](https://user-images.githubusercontent.com/116723128/207605646-b196030e-692d-463e-930b-222bb5c353d9.png)
 
-### The space complexity of Tim sort is O(n).
+The space complexity of Tim sort is O(n).
 
 ## Implementation of Tim sort
 
