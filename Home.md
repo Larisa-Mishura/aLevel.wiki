@@ -27,51 +27,51 @@ Now, divide the given array into two sub-arrays that are -
 
 ![image](https://user-images.githubusercontent.com/116723128/207600735-c20fccfa-3a84-4a9a-adb3-e2a24784e61c.png)
 
-### The first sub-array is
+The first sub-array is
 
 ![image](https://user-images.githubusercontent.com/116723128/207601132-75127957-f993-466b-a760-74d43555de56.png)
 
 ![image](https://user-images.githubusercontent.com/116723128/207601875-b01b29a8-6ea0-4beb-871a-13508ba15d18.png)
 
-### First iteration
+First iteration
 
-### a[1] = 10
+a[1] = 10
 
 ![image](https://user-images.githubusercontent.com/116723128/207602323-68d55c2a-a131-42ac-83e1-13728476c72b.png)
 
-### Second iteration
+Second iteration
 
 ### a[2] = 20
 
 ![image](https://user-images.githubusercontent.com/116723128/207602640-c0dc7e8d-bbe9-406d-a8d1-e24cd823775a.png)
 
-### Third iteration
+Third iteration
 
-### a[3] = 42
+a[3] = 42
 
 ![image](https://user-images.githubusercontent.com/116723128/207602916-162c7cef-f839-437e-925c-72223cd257ca.png)
 
-### The second sub-array is
+The second sub-array is
 
 ![image](https://user-images.githubusercontent.com/116723128/207603192-031bb04e-7c95-4e6c-9b00-0aef50b1ca00.png)
 
 ![image](https://user-images.githubusercontent.com/116723128/207603500-0303e059-94c1-44d2-acec-1c915ba08b65.png)
 
-### First iteration
+First iteration
 
-### a[1] = 25
+a[1] = 25
 
 ![image](https://user-images.githubusercontent.com/116723128/207603608-8b62c07f-93f1-49ff-afa7-94cbf33f5ba3.png)
 
-### Second iteration
+Second iteration
 
-### a[2] = 1
+a[2] = 1
 
 ![image](https://user-images.githubusercontent.com/116723128/207603851-2c5c41a5-c605-414b-8caa-f0d9b946c134.png)
 
-### Third iteration
+Third iteration
 
-### a[3] = 19
+a[3] = 19
 
 ![image](https://user-images.githubusercontent.com/116723128/207604137-cee02d08-cb45-4c9e-9eef-80c9def53780.png)
 
