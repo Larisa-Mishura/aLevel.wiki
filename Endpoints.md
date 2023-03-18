@@ -44,7 +44,7 @@
 * body :
 
        {
-        “name” : “Xxx”,
+        “name” : “Somebody”,
         “phone” : “+3806688888888”,
         “email” : “somebody@gmail.com”
         }
@@ -52,25 +52,20 @@
 * response	
 
        {
-       “id” : “12345”,
+       “id” : “Somebody”,
        “name” : “Xxx”,
        “phone” : “+3806688888888”,
        “email” : “somebody@gmail.com”
        }
-* Код відповіді	– 200
+* Код відповіді	– 200 або 404
 
 ## Користувач хоче видалити конкретну машину з конкретного замовлення 
 * Тип запиту	 – DELETE
-* URL	 	– http://auto.com/auto-salon/orders/cars/12345
-* Код відповіді	– 200
+* URL	 	– http://auto.com/auto-salon/orders/{order-id}cars/{car-id}
+* Код відповіді	– 200 або 404
 ## Користувач хоче подивитися всі машини, але отримує помилку сервера 
 * Тип запиту	 – GET
 * URL	 	– http://auto.ua/cars
-* response
-
-       {
-       “message” : “Server error”
-       }
 * Код відповіді	– 500 : Internal Server Error
 
 ## Користувач хоче змінити свій профіль але отримує помилку відсутності прав
@@ -87,7 +82,7 @@
 * response
 
        {
-       “message” : “No rights”
+       “message” : “User authentication failure”
        }
 * Код відповіді	– 401 : Unauthorized
 
