@@ -20,7 +20,7 @@
 
 ## Користувач хоче побачити інформацію про конкретну машину в конкретному магазині
 * Тип запиту – GET
-* URL – http://auto.com/auto-salon/cars/12345
+* URL – http://auto.com/auto-salon/12/cars/12345
 * response
 
        {
@@ -52,8 +52,8 @@
 * response	
 
        {
-       “id” : “Somebody”,
-       “name” : “Xxx”,
+       “id” : “12345”,
+       “name” : “Somebody”,
        “phone” : “+3806688888888”,
        “email” : “somebody@gmail.com”
        }
@@ -61,7 +61,7 @@
 
 ## Користувач хоче видалити конкретну машину з конкретного замовлення 
 * Тип запиту	 – DELETE
-* URL	 	– http://auto.com/auto-salon/orders/{order-id}cars/{car-id}
+* URL	 	– http://auto.com/auto-salon/orders/1234/cars/12345
 * Код відповіді	– 200 або 404
 ## Користувач хоче подивитися всі машини, але отримує помилку сервера 
 * Тип запиту	 – GET
